@@ -14,6 +14,10 @@
 			   ========================================= */
 
 			/* --- 1. PROJECT IMAGES FIX --- */
+			.features .image {
+				width: 100%;
+				margin-bottom: 1.25em;
+			}
 			.features .image img {
 				width: 100%;
 				height: 230px; /* Uniform height */
@@ -22,6 +26,10 @@
 				border-radius: 6px;
 				border: 1px solid rgba(0,0,0,0.05);
 				transition: transform 0.3s ease;
+			}
+			.features .image img.preview-full {
+				height: auto;
+				object-fit: contain;
 			}
             /* Hover Zoom Effect */
             .features li:hover .image img {
@@ -438,6 +446,7 @@
 									
 									<!-- Project 1: DevDocs AI v2 -->
 									<li>
+										<span class="image"><img src="images/devdocs.jpg" alt="DevDocs AI v2 — Python Custom RAG Microservice Architecture" class="preview-full" /></span>
 										<h3>DevDocs AI v2 &mdash; Custom RAG Microservice</h3>
 										<p>A custom NumPy RAG microservice (zero vector-DB wrappers) wrapped in FastAPI/Docker with a quantitative retrieval failure-analysis harness and OWASP LLM01 guardrails.</p>
 										<p><strong>Tech Stack:</strong> Python, FastAPI, NumPy, Pydantic v2, Docker, Gemini</p>
@@ -450,6 +459,7 @@
 
 									<!-- Project 2: DiscoveryLens Core -->
 									<li>
+										<span class="image"><img src="images/discoverylens.png" alt="DiscoveryLens Core — Live Stream Equity Discovery Interface" class="preview-full" /></span>
 										<h3>DiscoveryLens Core &mdash; Guardrailed Agentic Equity Discovery Microservice</h3>
 										<p>1,449-LOC 3-stage context-isolated agentic pipeline (<b>Gather &rarr; Skeptic &rarr; Synthesize</b>) with fail-closed <b>Pydantic v2</b> contracts blocking unverified BUY recommendations. Features a strict <code>Decimal</code> + <b>SHA-256</b> ledger (<code>yfinance</code> NSE/US), <b>OWASP Agentic Security</b> (ASI01/02/06/07/10) with randomized XML nonces and query loop-breaking, and a <b>FastAPI SSE</b> service (<code>X-API-Key</code>, 5 req/min rate limit, idempotency, stream replay, Gemini failover) verified by <b>68 pytest checks</b>, <code>mypy --strict</code>, <code>ruff</code>, and <code>gitleaks</code>.</p>
 										<p><strong>Tech Stack:</strong> Python 3.12, FastAPI, Pydantic v2, Google GenAI, Tavily, yfinance</p>
