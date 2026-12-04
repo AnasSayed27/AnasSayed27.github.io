@@ -448,7 +448,7 @@
 									<li>
 										<span class="image"><img src="images/devdocs.jpg" alt="DevDocs AI v2 — Python Custom RAG Microservice Architecture" class="preview-full" /></span>
 										<h3>DevDocs AI v2 &mdash; Custom RAG Microservice</h3>
-										<p>A custom NumPy RAG microservice (zero vector-DB wrappers) wrapped in FastAPI/Docker with a quantitative retrieval failure-analysis harness and OWASP LLM01 guardrails.</p>
+										<p>An 837-LOC custom NumPy RAG microservice (<code>MarkdownChunker</code> + cosine similarity) in non-root Dockerized FastAPI, with Gemini abstention, <code>X-API-Key</code> auth, OWASP LLM01 escaping, and Hit@1/MRR=1.0 benchmarks.</p>
 										<p><strong>Tech Stack:</strong> Python, FastAPI, NumPy, Pydantic v2, Docker, Gemini</p>
 										<footer class="major">
 											<ul class="actions special">
@@ -460,9 +460,9 @@
 									<!-- Project 2: DiscoveryLens Core -->
 									<li>
 										<span class="image"><img src="images/discoverylens.png" alt="DiscoveryLens Core — Live Stream Equity Discovery Interface" class="preview-full" /></span>
-										<h3>DiscoveryLens Core &mdash; Guardrailed Agentic Equity Discovery Microservice</h3>
-										<p>A 3-stage context-isolated agentic pipeline (Gather &rarr; Skeptic &rarr; Synthesize) in FastAPI SSE with fail-closed Pydantic v2 contracts, a Decimal/SHA-256 ledger, and OWASP Agentic guardrails.</p>
-										<p><strong>Tech Stack:</strong> Python 3.12, FastAPI, Pydantic v2, Google GenAI, Tavily, yfinance</p>
+										<h3>DiscoveryLens Core &mdash; Guardrailed Agentic Equity Research Pipeline</h3>
+										<p>A 1,449-LOC 3-stage context-isolated AI pipeline (Gather &rarr; Skeptic &rarr; Synthesize) in FastAPI SSE with fail-closed Pydantic v2 contracts, a Decimal/SHA-256 ledger, and OWASP ASI01/02/07/08 &amp; LLM02 controls.</p>
+										<p><strong>Tech Stack:</strong> Python 3.12, FastAPI, Pydantic v2, GenAI, Tavily, yfinance</p>
 										<footer class="major">
 											<ul class="actions special">
 												<li><a href="https://github.com/AnasSayed27/DiscoveryLens_Core" target="_blank" rel="noopener noreferrer" class="button small">View Code</a></li>
@@ -472,8 +472,9 @@
 
 									<!-- Project 3: CreditSense -->
 									<li>
-										<h3>CreditSense — AI-Based Credit Risk Scoring System</h3>
-										<p>A Dockerized NBFC credit-risk scoring API (XGBoost + SHAP + Setu AA sandbox) with 18 OWASP API findings audited &amp; remediated.</p>
+										<h3>CreditSense &mdash; Credit Risk Scoring &amp; Account Aggregator API</h3>
+										<p>A 2,017-LOC Dockerized credit risk scoring API (20-feature XGBoost + SHAP) with live Setu AA sandbox flows, HMAC-SHA256 webhook verification, and 17/18 OWASP API security findings resolved.</p>
+										<p><strong>Tech Stack:</strong> Python, XGBoost, SHAP, FastAPI, Docker</p>
 										<footer class="major">
 											<ul class="actions special">
 												<li><a href="https://github.com/AnasSayed27/CreditSense" target="_blank" rel="noopener noreferrer" class="button small">View Code</a></li>
