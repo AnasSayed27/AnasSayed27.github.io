@@ -461,7 +461,7 @@
 									<li>
 										<span class="image"><img src="images/discoverylens.png" alt="DiscoveryLens Core — Live Stream Equity Discovery Interface" class="preview-full" /></span>
 										<h3>DiscoveryLens Core &mdash; Guardrailed Agentic Equity Discovery Microservice</h3>
-										<p>1,449-LOC 3-stage context-isolated agentic pipeline (<b>Gather &rarr; Skeptic &rarr; Synthesize</b>) with fail-closed <b>Pydantic v2</b> contracts blocking unverified BUY recommendations. Features a strict <code>Decimal</code> + <b>SHA-256</b> ledger (<code>yfinance</code> NSE/US), <b>OWASP Agentic Security</b> (ASI01/02/06/07/10) with randomized XML nonces and query loop-breaking, and a <b>FastAPI SSE</b> service (<code>X-API-Key</code>, 5 req/min rate limit, idempotency, stream replay, Gemini failover) verified by <b>68 pytest checks</b>, <code>mypy --strict</code>, <code>ruff</code>, and <code>gitleaks</code>.</p>
+										<p>A 3-stage context-isolated agentic pipeline (Gather &rarr; Skeptic &rarr; Synthesize) in FastAPI SSE with fail-closed Pydantic v2 contracts, a Decimal/SHA-256 ledger, and OWASP Agentic guardrails.</p>
 										<p><strong>Tech Stack:</strong> Python 3.12, FastAPI, Pydantic v2, Google GenAI, Tavily, yfinance</p>
 										<footer class="major">
 											<ul class="actions special">
