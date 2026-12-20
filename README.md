@@ -23,6 +23,13 @@ I specialize in **Decision Intelligence**, bridging the gap between rigorous mac
 
 ## 💼 Professional Experience
 
+### Software Development and Automation Intern — Raman and Weil Pvt. Ltd.
+*December 2026 – Present | Mumbai, India (Hybrid) · Reporting to Head of Supply Chain Management*
+
+- Own the end-to-end delivery (scratch to deployment) of multiple standalone internal software projects replacing manual, Excel-driven supply chain workflows, targeted for consolidation into a single unified interface.
+- Currently building a **Sales Forecasting System** with a **Python**-based backend to automate demand forecasting processes previously managed in spreadsheets.
+- Partner directly with supply chain leadership to scope operational bottlenecks and select fit-for-purpose tooling for each automation module.
+
 ### Machine Learning Engineer Trainee (OJT) — Fusion Klassroom Edutech Limited
 *December 2025 – May 2026 | Mumbai, India*
 
