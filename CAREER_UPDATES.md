@@ -114,3 +114,27 @@ Looking forward to turning real operational bottlenecks into production systems 
 - [ ] Update the bullet points with the finalized unified-interface & deployment stack once selected.
 - [ ] Add verified, non-confidential impact metrics once the Sales Forecasting System is deployed and measured.
 - [ ] Decide whether to revisit the site/CV positioning headline and roll out updates to GitHub profile README, X/Twitter, Wellfound, Internshala, and Naukri.
+
+---
+
+## 7. Security Curriculum & Proof-of-Work Update (December 23, 2026)
+
+### Decision: Do NOT List LLM-Guided Study as a Certification or Course
+- **Rationale:** The 7-phase self-directed security curriculum completed via LLM has no issuing organization or verifiable certificate. Adding it under *Education & Certifications* risks weakening real issued credentials (Packt, DeepLearning.AI, Google).
+- **Strategy Applied Instead:** Surface verified **hands-on outputs**, **DevSecOps tooling** (`pip-audit`, `Trivy`, `gitleaks`), and **interview-defensible skills** directly inside `Technical Skills`, project evidence, and the portfolio's `Security Engineering & Applied Audits` block — while keeping `CV.pdf` at **1 crisp A4 page**.
+
+### Verified Hands-On Artifacts vs. Unconfirmed Labs
+| Phase / Item | Status | How Represented |
+|---|---|---|
+| Phase 1 — Annotated Wireshark JWT capture | Completed hands-on | Listed under skills/applied practice (`Wireshark (JWT Analysis)`, `JWT`, `TLS/HTTPS`, `Sessions/Cookies`). |
+| Phase 3 — PortSwigger Web Security Academy labs + CreditSense/RAG OWASP audits | Completed hands-on *(no exact lab count claimed)* | Listed in `CV.pdf`, `index.html`, and `README.md`. |
+| Phase 4 — CreditSense end-to-end STRIDE threat model | Completed hands-on & **public on GitHub** | Linked directly to [`CreditSense`](https://github.com/AnasSayed27/CreditSense) in `index.html` and highlighted in `CV.pdf`. |
+| Phase 2 (Linux VM lab), Phase 5 (crypto failure case studies), Phase 6 (cloud IAM audit), Phase 7 (CrewAI/SubSlash ASI 2026 mapping) | Concepts defensible; hands-on lab artifacts **not claimed** | Core concepts included cleanly in Skills (`Linux`, `Practical Cryptography`, `IAM Fundamentals`, `Secrets Management`, `MITRE ATLAS`, `OWASP ASI 2026`); no unverified completed audits/mappings claimed. |
+
+### Updated LinkedIn Security Additions (Ready to Paste)
+- **Additional LinkedIn Skill Tags:** `Application Security`, `OWASP`, `Threat Modeling`, `STRIDE`, `DevSecOps`, `API Security`, `Wireshark`, `Linux`, `Docker Security`
+- **Optional 1-Line Addition to LinkedIn About:**
+```text
+Hands-on across AppSec, AI Security, and DevSecOps: OWASP Web/API/LLM/Agentic (ASI 2026), STRIDE threat modeling, PortSwigger Web Security Academy labs, annotated Wireshark JWT analysis, and CI/CD security gating (pip-audit, Trivy, gitleaks).
+```
+- **Recommended Next Multiplier (Optional):** Publish sanitized write-ups (redacted Wireshark JWT capture + notes, PortSwigger takeaways, and an OWASP ASI 2026 mapping of `SubSlash AI`) in a dedicated public GitHub repo so every remaining phase turns into verifiable proof-of-work.

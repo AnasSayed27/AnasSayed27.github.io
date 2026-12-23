@@ -67,7 +67,8 @@ I specialize in **Decision Intelligence**, bridging the gap between rigorous mac
 - **Credit Risk & Financial Intelligence**: XGBoost, SHAP (Explainable AI), Risk Modeling, Scorecards, Modern Portfolio Theory (MPT)
 - **Generative AI & Autonomous Agents**: CrewAI, Multi-Agent Swarms, Custom RAG (NumPy Vector Retrieval), Hugging Face Embeddings, Google Gemini, LLMs
 - **Financial Data Engineering**: Macro ETL (yfinance, fredapi), Time-Series Validation (ADF Tests), Pandas, NumPy, SQL (PostgreSQL, SQLite)
-- **AI Security, Engineering & Deployment**: AI Security (OWASP Top 10 for LLMs, JWT Authentication), FastAPI (High-Performance REST APIs), Docker, Docker Compose, Microservices, Streamlit Dashboards, Next.js, React Native (Expo)
+- **AI & Application Security**: OWASP Top 10 (Web & API), OWASP LLM Top 10, OWASP Agentic Top 10 (ASI 2026), MITRE ATLAS, STRIDE Threat Modeling, PortSwigger Web Security Academy, Practical Cryptography (Hashing, Signing, Encryption), Wireshark (JWT Analysis)
+- **Systems, Networking & DevSecOps**: FastAPI (High-Performance REST APIs), Docker, Docker Compose, GitHub Actions CI/CD, `pip-audit`, `Trivy`, `gitleaks`, IAM Fundamentals, Secrets Management, Linux (Permissions, Services, SSH, Logs), TCP/IP, DNS, TLS/HTTPS, Sessions/Cookies, JWT, Streamlit, Next.js, React Native (Expo)
 
 ---
 
