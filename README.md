@@ -33,9 +33,8 @@ I specialize in **Decision Intelligence**, bridging the gap between rigorous mac
 ### Machine Learning Engineer Trainee (OJT) — Fusion Klassroom Edutech Limited
 *December 2025 – May 2026 | Mumbai, India*
 
-- Annotated and structured information from video-based sources into Excel and Google Sheets datasets for machine learning workflows.
-- Performed contextual analysis and inference to identify and populate structured data fields from unstructured video content.
-- Conducted quality verification and validation of annotated datasets while maintaining accuracy and meeting project deadlines during the On-the-Job Training program.
+- Ran a Gemini-assisted extraction pipeline converting 10+ hours of long-form educational video audio into structured concept records under a fixed 20+ field training schema.
+- Wrote Python (pandas, NumPy) schema-validation and cleaning scripts (null/duplicate/format checks) paired with human-in-the-loop QA against source audio/video to maintain labeling accuracy.
 
 ---
 
@@ -43,8 +42,10 @@ I specialize in **Decision Intelligence**, bridging the gap between rigorous mac
 
 | Project | Domain | Architecture & Highlights | Repository |
 |---|---|---|---|
-| **[CreditSense](https://github.com/AnasSayed27/CreditSense)** | FinTech / Credit Risk | Thin-file credit underwriting and risk scoring engine for Indian NBFCs. Evaluated against 307,000+ loan records using a 20-feature pipeline with SQL data extraction, dual-model XGBoost ensemble with SHAP explainability, and Dockerized FastAPI. | [GitHub](https://github.com/AnasSayed27/CreditSense) |
+| **[DevDocs AI v2](https://github.com/AnasSayed27/DevDocs_AI-v2)** | GenAI / Custom RAG | An 837-LOC (`src/`, 1,146 LOC with benchmark) standalone NumPy RAG microservice (`MarkdownChunker` + cosine similarity) in non-root Dockerized FastAPI, with Gemini abstention (`threshold=0.3`), `X-API-Key` auth, OWASP LLM01 escaping, and pure-NumPy TF-IDF benchmark (`Hit@1/MRR=1.0`, `4/25` in-domain, `4/5` OOD abstained; `17` pytest, CI gates). | [GitHub](https://github.com/AnasSayed27/DevDocs_AI-v2) |
+| **[DiscoveryLens Core](https://github.com/AnasSayed27/DiscoveryLens_Core)** | FinTech / Agentic AI | A 1,449-LOC 3-stage context-isolated pipeline (`Gather → Skeptic → Synthesize`) in FastAPI SSE with fail-closed Pydantic v2 contracts, a `Decimal`/canonical JSON `SHA-256` ledger, and OWASP `ASI01/02/07/08` & `LLM02` controls (`54` test functions / `77` parametrized pytest checks). | [GitHub](https://github.com/AnasSayed27/DiscoveryLens_Core) |
 | **[StockLens](https://github.com/AnasSayed27/stock-screener)** | Quantitative Finance / AI Agents | Fundamental analysis and stock screening engine for Indian equities (NSE). Evaluates stocks using an 11-criteria quality score and margin-of-safety valuation, with autonomous AI research agents for in-depth company synthesis. | [GitHub](https://github.com/AnasSayed27/stock-screener) |
+| **[CreditSense](https://github.com/AnasSayed27/CreditSense)** | FinTech / Credit Risk | A 2,017-LOC Dockerized credit risk scoring API (20-feature Setu FIP-2 cashflow extractor, XGBoost + SHAP) trained leakage-free on Indian CIBIL Kaggle (12-feature) and synthetic Setu FIP-2 (20-feature) profiles, with live Setu AA sandbox flows, HMAC-SHA256 webhook verification, an end-to-end STRIDE threat model, and 17/18 OWASP API security findings resolved. | [GitHub](https://github.com/AnasSayed27/CreditSense) |
 | **[Multi-Crop Plant Disease Detection](https://github.com/AnasSayed27/Multi-Crop_Plant_Disease_Detection)** | Computer Vision / AgriTech | Academic mini-project: Dual-Head Vision Transformer (ViT) platform classifying across 55+ crop species and 170+ disease types. Includes MobileNetV2 comparisons, OWASP-reviewed JWT authentication, and automated PDF clinical reports via FastAPI. | [GitHub](https://github.com/AnasSayed27/Multi-Crop_Plant_Disease_Detection) |
 | **[GoalsApp](https://github.com/AnasSayed27/GoalsApp)** | Mobile Development / Productivity | Gamified productivity mobile application built with React Native and Expo. Implements a 12-week goal execution methodology with nested sub-goals, weekly tasks, GitHub-style consistency heatmaps, and dynamic ranking tiers. | [GitHub](https://github.com/AnasSayed27/GoalsApp) |
 

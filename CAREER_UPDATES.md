@@ -13,7 +13,7 @@ This document records the exact internship facts, company context, positioning d
 | **Title (provisional)** | Software Development and Automation Intern *(offer letter not yet issued; update once formal title is confirmed)* |
 | **Company** | Raman and Weil Pvt. Ltd. |
 | **Location / Work Mode** | Mumbai, India (Hybrid) |
-| **Start Date** | December 14, 2026 |
+| **Start Date** | December 2026 |
 | **End Date / Duration** | Present *(duration not yet confirmed)* |
 | **Reporting Line** | Head of Supply Chain Management |
 | **Mandate** | Build multiple standalone projects from scratch through deployment to automate manual, Excel-driven supply chain workflows and consolidate them into a single unified interface. |
@@ -42,24 +42,26 @@ Verified public facts about **Raman & Weil Pvt. Ltd.** (used to inform accurate 
 ### Decision: Keep Existing Headlines Unchanged (for now)
 - **Portfolio site headline (`index.html`):** Kept as `AI Engineer | FinTech & Decision Intelligence`
 - **CV headline (`assets/CV.pdf`):** Kept as `Applied AI & Python/FastAPI Engineer | FinTech & Security-Hardened Systems`
-- **Rationale:** The role started on December 14, 2026, the formal offer letter and final unified-interface architecture are still pending, and the core portfolio identity remains centered on Applied AI, FinTech, and Decision Intelligence. Meanwhile, the **Sales Forecasting System** and end-to-end Python automation mandate naturally reinforce decision intelligence and production engineering inside the `Experience` section without diluting the headline.
+- **Rationale:** The role started in December 2026, the formal offer letter and final unified-interface architecture are still pending, and the core portfolio identity remains centered on Applied AI, FinTech, and Decision Intelligence. Meanwhile, the **Sales Forecasting System** and end-to-end Python automation mandate naturally reinforce decision intelligence and production engineering inside the `Experience` section without diluting the headline.
 - **When to revisit:** After (a) receiving the official offer letter / confirmed title, (b) finalizing the unified interface & deployment stack, or (c) landing measurable forecasting/automation results from the Supply Chain Management team.
 
 ---
 
 ## 4. Platform Rollout Scope
 
-**Decision:** Update **only the portfolio website, CV PDF, and LinkedIn** for now. All other career platforms are intentionally deferred until the offer letter, stack, and first deliverable milestones are locked.
+**Decision (Updated Dec 26, 2026):** Keep the portfolio website, CV PDF, and LinkedIn updated, and **un-defer foreign-outreach discovery profiles** (`GitHub Profile README`, `Wellfound`, `X/Twitter`, and `YC Work at a Startup`). Domestic mass portals remain deferred.
 
 | Surface | Status | Notes |
 |---|---|---|
 | Portfolio site (`index.html`) | Updated in repo | Added Raman and Weil Pvt. Ltd. above Fusion Klassroom under `#experience`; headline unchanged. |
 | Portfolio README (`README.md`) | Updated in repo | Added Raman and Weil Pvt. Ltd. under `Professional Experience`; positioning unchanged. |
-| Resume PDF (`assets/CV.pdf`) | Updated in repo | Rebuilt directly as a 1-page A4 PDF via ReportLab; original design, links, and headline preserved. |
+| Resume PDF (`assets/CV.pdf`) | Updated in repo | Rebuilt directly as a 1-page A4 phone-free PDF via ReportLab; original design, links, and headline preserved. |
 | **LinkedIn** | Ready to paste (below) | Experience entry, optional About patch, and optional announcement post prepared below. |
-| GitHub Profile README | Deferred | Out of scope for this update round. |
-| X / Twitter | Deferred | Out of scope for this update round. |
-| Wellfound / Internshala / Naukri | Deferred | Out of scope for this update round. |
+| **GitHub Profile README** | Active / In-Scope | Un-deferred Dec 26, 2026 for foreign outreach (pin 3 flagships + archive retired repos). |
+| **Wellfound** | Active / In-Scope | Un-deferred Dec 26, 2026 for foreign outreach. |
+| **X / Twitter** | Active / In-Scope | Un-deferred Dec 26, 2026 for foreign outreach. |
+| **YC Work at a Startup** | Active / In-Scope | Un-deferred Dec 26, 2026 for foreign outreach. |
+| Internshala / Naukri & domestic mass portals | Deferred | Out of scope for foreign-first outreach. |
 
 ---
 
